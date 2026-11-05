@@ -13,6 +13,7 @@ dependencies = [
 [project.scripts]
 step1 = "iq_plot.step1:main"
 step2 = "iq_plot.step2:main"
+step3 = "iq_plot.step3:main"
 
 [build-system]
 requires = ["setuptools>=61"]
